@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Playwright
+test-results/
+reports/
+
+# Virtual environment (if you create one)
+venv/
+.venv/
+env/
